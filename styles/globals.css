@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy: #0C2461;
+  --navy2: #1e3a8a;
+  --gold: #F5C518;
+  --gold2: #d4a800;
+  --bg: #ffffff;
+  --bg2: #f8f9fb;
+  --bg3: #f0f2f6;
+  --text: #0f172a;
+  --muted: #64748b;
+  --hint: #94a3b8;
+  --border: #e2e8f0;
+  --border2: #cbd5e1;
+  --r: 6px;
+  --rl: 10px;
+  --font: 'IBM Plex Sans', sans-serif;
+  --mono: 'IBM Plex Mono', monospace;
+}
+
+html, body {
+  height: 100%;
+  font-family: var(--font);
+  background: var(--bg3);
+  color: var(--text);
+}
+
+#__next {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+button, input, select, textarea { font-family: var(--font); }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 10px; }
